@@ -104,7 +104,7 @@ python main.py --dataset /path/to/dataset
 
 [https://github.com/a-coman/llm-viewer](https://github.com/a-coman/llm-viewer)
 
-The page is availible online at: https://viewer.a-coman.dev/gpt_5_2/
+The page is available online at: https://a-coman.github.io/llm-viewer/gpt_5_2/
 
 Static site for reading the generated instances next to the metrics from the tools above. 
 
@@ -148,4 +148,4 @@ git push
 ```
 
 ## License
-**LIMoGen** is licensed under the **MIT License** (see `LICENSE`). llm-instancer, llm-evaluator, ged, graphdiff, and llm-viewer are also MIT-licensed, each with its own `LICENSE` file. USE keeps its own license, the GNU GPL v2 (see `use/COPYING`), and so does each third-party library the tools depend on.
+**LIMoGen** is copyright © 2026 Andrei Coman and is licensed under the **GNU General Public License v3.0 or later** (see `LICENSE`). llm-instancer, llm-evaluator, ged, graphdiff, and llm-viewer use the same license, each with its own `LICENSE` file. USE keeps its own license, the GNU GPL v2 (see `use/COPYING`), and so does each third-party library the tools depend on.
