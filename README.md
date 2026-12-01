@@ -89,16 +89,12 @@ uv run pytest -q
 
 [https://github.com/a-coman/graphdiff](https://github.com/a-coman/graphdiff)
 
-An alternative to GED. Converts SOIL instances to labeled graphs and compares them with the shortest-path kernel from GraKeL. Node labels (classes) are used, edge labels (associations) are not. Each experiment directory receives a `grakel.md` file with a normalized similarity matrix and a dissimilarity matrix. Dissimilarity is the square root of one minus the similarity.
+A size-insensitive complement to GED. Converts SOIL instances to labeled graphs and compares them with GraKeL graph kernels. Each experiment directory receives a `grakel_sp.md` (shortest-path kernel) and a `grakel_wl.md` (Weisfeiler-Lehman subtree kernel). Each report covers two graph variants, one with only class labels on the nodes and one where every link becomes an extra node labeled by its association. Kernels are cosine-normalized, so they compare the proportions of patterns rather than their number, and the dissimilarity is the square root of one minus the normalized kernel.
 
-GraKeL in this repository requires Python 2.7.18. [pyenv](https://github.com/pyenv/pyenv) is the straightforward way to get it.
+Requires [uv](https://docs.astral.sh/uv/) and Python 3.13.
 
 ```bash
-pyenv install 2.7.18
-pyenv virtualenv 2.7.18 graphdiff
-pyenv activate graphdiff
-pip install -r requirements.txt
-python main.py --dataset /path/to/dataset
+uv run main.py --dataset /path/to/dataset
 ```
 
 ## llm-viewer
