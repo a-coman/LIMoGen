@@ -14,6 +14,7 @@ Its the main documentation for the project. For easy access it contains:
 - The prompts in .txt format used for the generation and llm-as-a-judge evaluation in the `prompts` folder. 
 - The expert evaluation of the judge reasoning and constraints added to each model in `experts-judge-eval.xlsx`
 - The new domain models with the 48 OCL constraints added from `experts-judge-eval.xlsx` evaluation in the .use class diagrams in the `models-with-ocl` folder.
+- The robustness of the judge in `experts-judge/judge-robustness.md`, computed from three re-runs of the judge on the 100 audited instances, whose responses and logs are in the `experts-judge/robustness` folder.
 
 ## llm-instancer
 
