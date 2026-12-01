@@ -27,7 +27,7 @@ Requires Java 21 and Maven. Put API keys in a `.env` file in the project root. G
 Set the model, strategy, domain, repetition count, and model set in `src/main/java/es/uma/Main.java`, then run:
 
 ```bash
-mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java -Dexec.mainClass=es.uma.Main
+mvn -q compile exec:java
 ```
 
 The model set picks the class diagrams: `MODELS` reads `src/main/resources/models`, and `MODELS_WITH_OCL` reads `src/main/resources/models-with-ocl`. They are copies of `docs/models` and `docs/experts-judge/models-with-ocl`.
@@ -55,7 +55,7 @@ It also renders every instance as a PDF object diagram, and `es.uma.JudgeAnalysi
 Requires Java 21 and Maven. The judge and the semantic checks need `GEMINI_KEY` and `OPENROUTER_API_KEY` in a `.env` file, and the movie and address realism checks need `OMDB_KEY` and `GEOAPIFY_KEY`. `es.uma.Main` runs all of the metrics and the PDF export on the `GPT_5_2` dataset.
 
 ```bash
-mvn -q compile org.codehaus.mojo:exec-maven-plugin:3.5.0:java -Dexec.mainClass=es.uma.Main
+mvn -q compile exec:java
 ```
 
 Class diagrams are read from `src/main/resources/models` and `src/main/resources/models-with-ocl`, the same copies llm-instancer uses.
