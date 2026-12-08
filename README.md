@@ -8,13 +8,15 @@ In order to maintain commit history, reproducibilty and ease of maintenance, the
 
 ## docs
 
-Its the main documentation for the project. For easy access it contains:
+It is the main documentation for the project and the reference copy of the data. The datasets inside `llm-evaluator` and `llm-viewer` are working copies of `docs/instances`. For easy access it contains:
 - The 10 domain models used for the generation in the `models` folder.
-- The instances generated with `llm-instancer`, and the metrics computed with `llm-evaluator`, `ged` and `graphdiff` in the `instances` folder from various experiments (two experiments with GPT 4o and different prompts (GPT 4o_old), and the one from the paper with GPT 5.2).
-- The prompts in .txt format used for the generation and llm-as-a-judge evaluation in the `prompts` folder. 
-- The expert evaluation of the judge reasoning and constraints added to each model in `experts-judge-eval.xlsx`
-- The new domain models with the 48 OCL constraints added from `experts-judge-eval.xlsx` evaluation in the .use class diagrams in the `models-with-ocl` folder.
+- The instances generated with `llm-instancer`, and the metrics computed with `llm-evaluator`, `ged` and `graphdiff`, in the `instances` folder. `GPT_5_2` holds the instances and metrics reported in the paper. `GPT_4O` and `GPT_4O_old` hold two earlier experiments with GPT 4o and different prompts.
+- The prompts in .txt format used for the generation and the llm-as-a-judge evaluation in the `ai-prompts` folder.
+- The expert evaluation of the judge reasoning in `experts-judge/experts_judge_eval.xlsx`.
+- The 48 OCL invariants derived from that evaluation in `experts-judge/added-ocl-constraints.xlsx`, and the domain models extended with them, as .use class diagrams, in the `experts-judge/models-with-ocl` folder.
+- The review of the instances labeled realistic by the judge that violate at least one of the new invariants in `experts-judge/ocl-flagged-judge-realistic.xlsx`.
 - The robustness of the judge in `experts-judge/judge-robustness.md`, computed from three re-runs of the judge on the 100 audited instances, whose responses and logs are in the `experts-judge/robustness` folder.
+- Preliminary experiments that are not part of the paper (other LLMs, without USE, scalability...) in the `preliminary` folder (see its README).
 
 ## llm-instancer
 
@@ -120,7 +122,7 @@ As the repo is organized in different tools and repositories, with github submod
 
 clone:
 ```bash
-git clone --recurse-submodules git@github.com:a-coman/LIMoGen.git
+git clone --recurse-submodules https://github.com/a-coman/LIMoGen.git
 ```
 
 pull new updates:
@@ -145,4 +147,6 @@ git push
 ```
 
 ## License
-**LIMoGen** is copyright © 2026 Andrei Coman and is licensed under the **GNU General Public License v3.0 or later** (see `LICENSE`). llm-instancer, llm-evaluator, ged, graphdiff, and llm-viewer use the same license, each with its own `LICENSE` file. USE keeps its own license, the GNU GPL v2 (see `use/COPYING`), and so does each third-party library the tools depend on.
+**LIMoGen** is copyright © 2026 Andrei Coman and its code is licensed under the **GNU General Public License v3.0 or later** (see `LICENSE`). llm-instancer, llm-evaluator, ged, graphdiff, and llm-viewer use the same license, each with its own `LICENSE` file. USE keeps its own license, the GNU GPL v2 or later (see `use/COPYING`), and so does each third-party library the tools depend on.
+
+The data in `docs`, and its working copies in `llm-evaluator/src/main/resources/dataset` and `llm-viewer/public/data`, is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International** license ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). This covers the generated instances, the metrics, the prompts, the expert evaluations, and the domain models created by the authors. The domain models adapted from ModelSet keep the terms of their original sources.

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "Repository for the paper: LLM-based Generation of Diverse and Realistic Domain Model Instances"
+authors:
+  - given-names: Andrei
+    family-names: Coman
+    affiliation: "University of Málaga"
+    orcid: "https://orcid.org/0009-0002-6596-0953"
+  - given-names: Lola
+    family-names: Burgueño
+    affiliation: "University of Málaga"
+    orcid: "https://orcid.org/0000-0002-7779-8810"
+  - given-names: Dominik
+    family-names: Bork
+    affiliation: "TU Wien"
+    orcid: "https://orcid.org/0000-0001-8259-2297"
+  - given-names: Manuel
+    family-names: Wimmer
+    affiliation: "Johannes Kepler University Linz"
+    orcid: "https://orcid.org/0000-0002-1124-7098"
+repository-code: "https://github.com/a-coman/LIMoGen"
+license:
+  - GPL-3.0-or-later
+  - CC-BY-SA-4.0
+keywords:
+  - model-driven engineering
+  - domain models
+  - UML object diagrams
+  - model instances
+  - large language models
+  - LLM-as-a-judge
+  - OCL
+  - USE
